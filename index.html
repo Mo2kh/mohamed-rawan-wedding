@@ -3,21 +3,47 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f7f2e9">
+<meta name="theme-color" content="#173b34">
 <meta name="description" content="Wedding invitation for Mohamed and Rawan — 31 December 2026.">
-<title>Mohamed & Rawan — Wedding Invitation</title>
+<title>Mohamed &amp; Rawan — Wedding Invitation</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--ivory:#f7f2e9;--paper:#fffdf8;--ink:#40372e;--muted:#887963;--gold:#ad8b55;--line:#dfd2bd}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ivory);color:var(--ink);font-family:Montserrat,Arial,sans-serif;font-weight:300}
-button,a{ -webkit-tap-highlight-color:transparent}
-.hero{min-height:100svh;display:grid;place-items:center;padding:30px 18px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 38%,#fffdf9 0,#f7f0e5 58%,#e9dece 100%)}
-.hero:before,.hero:after{content:"";position:absolute;width:310px;height:310px;border:1px solid #c5a97866;border-radius:50%;top:-190px;pointer-events:none}.hero:before{left:-145px}.hero:after{right:-145px}
-.frame{width:min(100%,680px);padding:58px 28px 52px;text-align:center;border:1px solid #b99b6d;outline:1px solid #b99b6d66;outline-offset:8px;position:relative;background:#fffdf8b8;box-shadow:0 22px 70px #55452a12;animation:rise 1.2s both}
-@keyframes rise{from{opacity:0;transform:translateY(22px) scale(.985)}to{opacity:1;transform:none}}
-.kicker{letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-size:10px}
+:root{--ivory:#f4efe4;--paper:#fffaf0;--ink:#25352f;--muted:#817967;--gold:#b99a62;--line:#d9c9aa;--green:#173b34;--rose:#b98278}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ivory);color:var(--ink);font-family:Montserrat,Arial,sans-serif;font-weight:300}button,a{-webkit-tap-highlight-color:transparent}
+.opening{position:fixed;inset:0;z-index:20;background:radial-gradient(ellipse at 50% 40%,#31574b 0,#1b4038 48%,#102d28 100%);display:grid;place-items:center;padding:24px;perspective:1200px;overflow:hidden;transition:opacity .95s ease,visibility .95s ease}
+.opening:before,.opening:after{content:"";position:absolute;width:280px;height:280px;border:1px solid #c9b17d35;border-radius:50%;pointer-events:none}
+.opening:before{top:-170px;left:-110px}.opening:after{right:-130px;bottom:-180px}
+.opening.hide{opacity:0;visibility:hidden;pointer-events:none}
+.opening-copy{position:absolute;top:11%;left:0;right:0;text-align:center;color:#f6eddd}
+.opening-copy .eyebrow{font-size:9px;letter-spacing:.32em;text-transform:uppercase;color:#d6bd8a}
+.opening-copy h2{font:400 clamp(35px,9vw,48px) "Cormorant Garamond",serif;margin:10px 0 3px;color:#fff8e9}
+.opening-copy p{font:italic 18px "Cormorant Garamond",serif;color:#d9c9a9;margin:0}
+.envelope-wrap{width:min(88vw,390px);height:470px;position:relative;display:grid;place-items:center;transform-style:preserve-3d;animation:envelopeFloat 4.8s ease-in-out infinite}
+@keyframes envelopeFloat{0%,100%{transform:translateY(0) rotate(-.4deg)}50%{transform:translateY(-9px) rotate(.4deg)}}
+.opening-kicker{position:absolute;top:18px;left:0;right:0;text-align:center;color:#e7d7b5;font-size:9px;letter-spacing:.34em;text-transform:uppercase}
+.envelope{position:absolute;bottom:38px;width:100%;height:250px;filter:drop-shadow(0 24px 28px #071d19aa);transform-style:preserve-3d}
+.envelope-back{position:absolute;inset:0;background:#e9dcc3;border:1px solid #d0b987;border-radius:5px}
+.envelope-pocket{position:absolute;inset:0;background:linear-gradient(145deg,#f6eddd,#dfcba8);clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%);z-index:4;border-radius:4px}
+.envelope-flap{position:absolute;inset:0 0 auto;height:72%;background:linear-gradient(160deg,#f9f0df,#d9c39a);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top center;transform:rotateX(0deg);transition:transform 1s cubic-bezier(.2,.7,.2,1);z-index:6}
+.letter{position:absolute;left:7%;right:7%;bottom:12px;height:218px;background:#fffaf0;border:1px solid #d5c29b;z-index:2;text-align:center;padding:24px 12px 12px;transition:transform 1.15s cubic-bezier(.2,.75,.2,1),bottom 1.15s;box-shadow:0 4px 20px #4b39201c}
+.letter:before{content:"";position:absolute;inset:8px;border:1px solid #d9c9a9;pointer-events:none}
+.letter-small{font-size:8px;letter-spacing:.28em;text-transform:uppercase;color:#9a8050}
+.letter-monogram{font:italic 43px "Cormorant Garamond",serif;color:#a78955;margin:8px 0 1px}
+.letter-names{font:400 28px "Cormorant Garamond",serif;color:#27483e}
+.letter-date{font-size:8px;letter-spacing:.18em;color:#887b64;margin-top:9px}
+.wax-seal{position:absolute;left:50%;top:50%;transform:translate(-50%,-15%);width:67px;height:67px;border-radius:50%;z-index:8;background:radial-gradient(circle at 35% 30%,#d8b77b,#a77e43 65%,#76552e);border:2px solid #e2c990;box-shadow:0 4px 9px #4c321c66,inset 0 0 0 2px #8d6738;color:#fff0d0;font:italic 28px "Cormorant Garamond",serif;display:grid;place-items:center;transition:opacity .35s,transform .55s}
+.envelope-hint{position:absolute;bottom:-5px;left:0;right:0;text-align:center;color:#e8d9bc;font-size:9px;letter-spacing:.2em;text-transform:uppercase}
+.opening.opened .envelope-flap{transform:rotateX(180deg);z-index:1}
+.opening.opened .letter{transform:translateY(-170px);bottom:55px}
+.opening.opened .wax-seal{opacity:0;transform:translate(-50%,-15%) scale(.5)}
+.opening.opened .envelope-wrap{animation:none}
+.open-btn{position:absolute;inset:0;width:100%;height:100%;z-index:10;border:0;background:transparent;color:transparent;font-size:0;cursor:pointer}
+.opening-note{position:absolute;bottom:20px;left:0;right:0;text-align:center;color:#cdbb98;font-size:9px;letter-spacing:.16em}
+.hero{min-height:100svh;display:grid;place-items:center;padding:30px 18px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 38%,#fffaf0 0,#f2eadb 58%,#e5d8c3 100%)}
+.frame{width:min(100%,680px);padding:58px 28px 52px;text-align:center;border:1px solid #b99b6d;outline:1px solid #b99b6d66;outline-offset:8px;position:relative;background:#fffdf8b8;box-shadow:0 22px 70px #55452a12}
+.kicker,.section-kicker{letter-spacing:.25em;text-transform:uppercase;color:var(--gold);font-size:10px}
 .monogram{font-family:"Cormorant Garamond",serif;font-size:clamp(64px,13vw,100px);line-height:.9;color:var(--gold);margin:26px 0 15px}
 .names{font-family:"Cormorant Garamond",serif;font-size:clamp(42px,9vw,68px);font-weight:400;line-height:1.05;margin:0}
 .amp{color:var(--gold);font-style:italic;padding:0 5px}
@@ -27,11 +53,10 @@ button,a{ -webkit-tap-highlight-color:transparent}
 .details{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);line-height:2}
 .scroll{position:absolute;bottom:22px;left:0;right:0;font-size:9px;letter-spacing:.25em;color:var(--muted);text-transform:uppercase}
 section{padding:82px 20px}.inner{width:min(100%,760px);margin:auto;text-align:center}
-.section-kicker{font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:var(--gold)}
-h2{font-family:"Cormorant Garamond",serif;font-size:clamp(38px,7vw,54px);font-weight:400;margin:12px 0 22px}
+h2.section-title{font-family:"Cormorant Garamond",serif;font-size:clamp(38px,7vw,54px);font-weight:400;margin:12px 0 22px}
+.story,.gallery{background:var(--paper)}
 .verse{font-family:"Cormorant Garamond",serif;font-size:27px;line-height:1.7;color:#69563e;max-width:620px;margin:20px auto}
 .translation{font-size:12px;line-height:2;color:var(--muted);max-width:550px;margin:14px auto}
-.story,.gallery{background:var(--paper)}
 .countdown{display:flex;justify-content:center;gap:clamp(12px,4vw,34px);margin:34px auto 8px}
 .unit{min-width:62px}.num{font-family:"Cormorant Garamond",serif;font-size:clamp(38px,8vw,58px);color:var(--gold);line-height:1}.unit small{font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
 .event{background:linear-gradient(135deg,#eee4d5,#f9f5ee 55%,#e9dece)}
@@ -40,158 +65,84 @@ h2{font-family:"Cormorant Garamond",serif;font-size:clamp(38px,7vw,54px);font-we
 .event-line{font-size:12px;line-height:2.2;color:var(--muted);letter-spacing:.06em}
 .actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:25px}
 .btn{display:inline-block;padding:13px 20px;border:1px solid var(--gold);color:#6b573b;text-decoration:none;background:transparent;font:500 10px Montserrat,sans-serif;letter-spacing:.15em;text-transform:uppercase;cursor:pointer}
-.btn.primary{background:#a98a59;color:white}
+.btn.primary{background:#23483e;color:#fffaf0}
 .gallery-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:30px auto;max-width:620px}
 .gallery-tile{aspect-ratio:4/5;background:linear-gradient(145deg,#e6d9c6,#f8f3ea 50%,#c9b18b);display:grid;place-items:center;color:#8a7557;font-family:"Cormorant Garamond",serif;font-size:23px}
 .gallery-tile:nth-child(2){background:linear-gradient(35deg,#cbb99e,#f6eee1 55%,#ded0bc)}
-.rsvp{background:#f3ecdf}
-input,select{width:min(100%,360px);padding:14px;border:1px solid var(--line);background:#fffdf8;color:var(--ink);font:12px Montserrat,sans-serif;margin:6px}
+.rsvp{background:#f3ecdf}input,select{width:min(100%,360px);padding:14px;border:1px solid var(--line);background:#fffdf8;color:var(--ink);font:12px Montserrat,sans-serif;margin:6px}
 footer{text-align:center;padding:34px 15px;color:var(--muted);font-family:"Cormorant Garamond",serif;font-size:22px}
 .music-control{position:fixed;right:16px;bottom:16px;z-index:5;border-radius:999px;background:#fffdf0ed;box-shadow:0 4px 20px #40372e22}
-.opening{position:fixed;inset:0;z-index:10;background:radial-gradient(ellipse at center,#fffdf8,#e9dece);display:grid;place-items:center;padding:24px;transition:opacity .9s ease,visibility .9s ease}
-.opening.hide{opacity:0;visibility:hidden;pointer-events:none}
-.open-card{width:min(100%,520px);text-align:center;padding:48px 25px;border:1px solid var(--gold);outline:1px solid #b99b6d66;outline-offset:7px;background:#fffdf8d9}
-.open-card .monogram{margin:18px 0}
-.open-card p{font-family:"Cormorant Garamond",serif;font-size:23px;color:var(--muted)}
-.open-btn{margin-top:12px}
-@media(max-width:480px){.frame{padding:48px 17px}.countdown{gap:10px}.unit{min-width:55px}section{padding:65px 18px}}
+@media(max-width:480px){.envelope-wrap{height:430px}.envelope{bottom:35px;height:225px}.letter{height:198px}.opening-copy{top:9%}.frame{padding:48px 17px}.countdown{gap:10px}.unit{min-width:55px}section{padding:65px 18px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <div class="opening" id="opening">
- <div class="open-card">
-  <div class="kicker">You are warmly invited</div>
-  <div class="monogram">M <span style="font-size:.55em">&</span> R</div>
-  <div class="names">Mohamed <span class="amp">&</span> Rawan</div>
-  <p>A celebration of love, a beginning of forever</p>
-  <a class="btn primary open-btn" id="openInvitation" href="#home" onclick="document.getElementById('opening').classList.add('hide'); try { toggleMusic().catch(function(){}); } catch(e) {}">Open Invitation</a>
-  <div class="translation">Tap to enter · Sound is optional</div>
+ <div class="opening-copy"><div class="eyebrow">A little something for you</div><h2>With love,</h2><p>an invitation to celebrate forever</p></div>
+ <div class="envelope-wrap">
+  <div class="opening-kicker">A sealed invitation · M &amp; R</div>
+  <div class="envelope" id="envelope">
+   <div class="envelope-back"></div>
+   <div class="letter"><div class="letter-small">Together with their families</div><div class="letter-monogram">M <span style="font-size:.55em">&amp;</span> R</div><div class="letter-names">Mohamed &amp; Rawan</div><div class="letter-date">THURSDAY · 31 DECEMBER 2026</div></div>
+   <div class="envelope-pocket"></div><div class="envelope-flap"></div><div class="wax-seal">M<span style="font-size:.7em">&amp;</span>R</div>
+   <button class="open-btn" id="openInvitation" type="button" aria-label="Open the wedding invitation">Open invitation</button>
+  </div>
+  <div class="envelope-hint">Tap the wax seal to open</div>
  </div>
+ <div class="opening-note">A moment made special · Sound is optional</div>
 </div>
 
 <button class="btn music-control" id="musicToggle" aria-pressed="false">♫ Music: Off</button>
+<header class="hero" id="home"><div class="frame">
+ <div class="kicker">Together with their families</div><div class="monogram">M <span style="font-size:.55em">&amp;</span> R</div>
+ <h1 class="names">Mohamed <span class="amp">&amp;</span> Rawan</h1><p class="intro">Joyfully invite you to celebrate their wedding</p><div class="rule"></div>
+ <div class="kicker">Thursday</div><div class="date">31 December 2026</div>
+ <div class="details">At four o’clock in the afternoon<br>Al Safa Hall · Al-Moshir Tantawy Mosque</div>
+ </div><div class="scroll">A day to remember · Scroll to explore</div></header>
 
-<header class="hero" id="home">
- <div class="frame">
-  <div class="kicker">Together with their families</div>
-  <div class="monogram">M <span style="font-size:.55em">&</span> R</div>
-  <h1 class="names">Mohamed <span class="amp">&</span> Rawan</h1>
-  <p class="intro">Joyfully invite you to celebrate their wedding</p>
-  <div class="rule"></div>
-  <div class="kicker">Thursday</div>
-  <div class="date">31 December 2026</div>
-  <div class="details">At four o’clock in the afternoon<br>Al Safa Hall · Al-Moshir Tantawy Mosque</div>
- </div>
- <div class="scroll">A day to remember · Scroll to explore</div>
-</header>
+<section class="story"><div class="inner"><div class="section-kicker">A promise of love</div>
+ <h2 class="section-title">And He placed between you affection and mercy</h2>
+ <div class="verse" dir="rtl">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً</div>
+ <div class="translation">“And among His signs is that He created for you spouses from among yourselves so that you may find comfort in them; and He has placed between you affection and mercy.”<br>Qur’an 30:21</div>
+ </div></section>
 
-<section class="story">
- <div class="inner">
-  <div class="section-kicker">A promise of love</div>
-  <h2>And He placed between you affection and mercy</h2>
-  <div class="verse" dir="rtl">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً</div>
-  <div class="translation">“And among His signs is that He created for you spouses from among yourselves so that you may find comfort in them; and He has placed between you affection and mercy.”<br>Qur’an 30:21</div>
- </div>
-</section>
+<section><div class="inner"><div class="section-kicker">The big day</div><h2 class="section-title">Counting down to forever</h2>
+ <div class="countdown" aria-live="polite"><div class="unit"><div class="num" id="days">--</div><small>Days</small></div><div class="unit"><div class="num" id="hours">--</div><small>Hours</small></div><div class="unit"><div class="num" id="minutes">--</div><small>Minutes</small></div><div class="unit"><div class="num" id="seconds">--</div><small>Seconds</small></div></div>
+ <p class="translation" id="countdownMessage">Until we celebrate together.</p></div></section>
 
-<section>
- <div class="inner">
-  <div class="section-kicker">The big day</div><h2>Counting down to forever</h2>
-  <div class="countdown" aria-live="polite">
-   <div class="unit"><div class="num" id="days">--</div><small>Days</small></div>
-   <div class="unit"><div class="num" id="hours">--</div><small>Hours</small></div>
-   <div class="unit"><div class="num" id="minutes">--</div><small>Minutes</small></div>
-   <div class="unit"><div class="num" id="seconds">--</div><small>Seconds</small></div>
-  </div>
-  <p class="translation" id="countdownMessage">Until we celebrate together.</p>
- </div>
-</section>
+<section class="event"><div class="inner"><div class="section-kicker">Join us</div><h2 class="section-title">When &amp; Where</h2>
+ <div class="event-card"><div class="event-title">The Wedding Celebration</div><div class="rule"></div>
+ <div class="event-line">THURSDAY · 31 DECEMBER 2026</div><div class="event-line">4:00 PM</div><div class="rule"></div><div class="event-title">Al Safa Hall</div>
+ <div class="event-line">Al-Moshir Tantawy Mosque<br>New Cairo, Egypt</div>
+ <div class="actions"><a class="btn primary" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Al+Moshir+Tantawy+Mosque+Cairo+Egypt">Open in Google Maps</a>
+ <a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Wedding%20of%20Mohamed%20%26%20Rawan&amp;dates=20261231T140000Z/20261231T180000Z&amp;details=Wedding%20celebration%20at%20Al%20Safa%20Hall%2C%20Al-Moshir%20Tantawy%20Mosque%2C%20New%20Cairo&amp;location=Al%20Moshir%20Tantawy%20Mosque%2C%20Cairo%2C%20Egypt" target="_blank" rel="noopener">Add to Calendar</a></div></div></div></section>
 
-<section class="event">
- <div class="inner">
-  <div class="section-kicker">Join us</div><h2>When & Where</h2>
-  <div class="event-card">
-   <div class="event-title">The Wedding Celebration</div><div class="rule"></div>
-   <div class="event-line">THURSDAY · 31 DECEMBER 2026</div><div class="event-line">4:00 PM</div>
-   <div class="rule"></div><div class="event-title">Al Safa Hall</div>
-   <div class="event-line">Al-Moshir Tantawy Mosque<br>New Cairo, Egypt</div>
-   <div class="actions">
-    <a class="btn primary" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Al+Moshir+Tantawy+Mosque+Cairo+Egypt">Open in Google Maps</a>
-    <a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Wedding%20of%20Mohamed%20%26%20Rawan&dates=20261231T140000Z/20261231T180000Z&details=Wedding%20celebration%20at%20Al%20Safa%20Hall%2C%20Al-Moshir%20Tantawy%20Mosque%2C%20New%20Cairo&location=Al%20Moshir%20Tantawy%20Mosque%2C%20Cairo%2C%20Egypt" target="_blank" rel="noopener">Add to Calendar</a>
-   </div>
-  </div>
- </div>
-</section>
+<section class="gallery"><div class="inner"><div class="section-kicker">Our memories</div><h2 class="section-title">A little glimpse of us</h2>
+ <p class="translation">A place for your favourite moments from our celebration.</p><div class="gallery-grid"><div class="gallery-tile">Our Story</div><div class="gallery-tile">Our Day</div></div>
+ <p class="translation">You can replace these placeholders with your favourite couple photos later.</p></div></section>
 
-<section class="gallery">
- <div class="inner">
-  <div class="section-kicker">Our memories</div><h2>A little glimpse of us</h2>
-  <p class="translation">A place for your favourite moments from our celebration.</p>
-  <div class="gallery-grid"><div class="gallery-tile">Our Story</div><div class="gallery-tile">Our Day</div></div>
-  <p class="translation">You can replace these placeholders with your favourite couple photos later.</p>
- </div>
-</section>
-
-<section class="rsvp">
- <div class="inner">
-  <div class="section-kicker">Kindly respond</div><h2>Will you join us?</h2>
-  <p class="translation">Your presence would mean the world to us.</p>
-  <form id="rsvpForm">
-   <input id="guestName" required maxlength="80" placeholder="Your name" aria-label="Your name"><br>
-   <select id="attendance" aria-label="Attendance"><option value="Joyfully accepts">Joyfully accepts</option><option value="Regretfully declines">Regretfully declines</option></select><br>
-   <input id="guestCount" type="number" min="1" max="20" value="1" required aria-label="Number of guests" placeholder="Number of guests"><br>
-   <button class="btn primary" type="submit">Send RSVP on WhatsApp</button>
-  </form>
-  <p class="translation">Your response will open WhatsApp with a message addressed to Mohamed & Rawan.</p>
- </div>
-</section>
-<footer>With love, Mohamed & Rawan</footer>
+<section class="rsvp"><div class="inner"><div class="section-kicker">Kindly respond</div><h2 class="section-title">Will you join us?</h2>
+ <p class="translation">Your presence would mean the world to us.</p>
+ <form id="rsvpForm"><input id="guestName" required maxlength="80" placeholder="Your name" aria-label="Your name"><br>
+ <select id="attendance" aria-label="Attendance"><option value="Joyfully accepts">Joyfully accepts</option><option value="Regretfully declines">Regretfully declines</option></select><br>
+ <input id="guestCount" type="number" min="1" max="20" value="1" required aria-label="Number of guests" placeholder="Number of guests"><br>
+ <button class="btn primary" type="submit">Send RSVP on WhatsApp</button></form>
+ <p class="translation">Your response will open WhatsApp with a message addressed to Mohamed &amp; Rawan.</p></div></section>
+<footer>With love, Mohamed &amp; Rawan</footer>
 
 <script>
-/* Countdown: Cairo local time, Thursday 31 December 2026 at 4:00 PM (UTC+2). */
-const target = new Date('2026-12-31T16:00:00+02:00').getTime();
-function tick(){
- const diff=target-Date.now(), msg=document.getElementById('countdownMessage');
- if(diff<=0){['days','hours','minutes','seconds'].forEach(id=>document.getElementById(id).textContent='00');msg.textContent='The celebration day is here!';return;}
- const vals={days:Math.floor(diff/86400000),hours:Math.floor(diff%86400000/3600000),minutes:Math.floor(diff%3600000/60000),seconds:Math.floor(diff%60000/1000)};
- Object.entries(vals).forEach(([k,v])=>document.getElementById(k).textContent=String(v).padStart(2,'0'));
-}
+const target=new Date('2026-12-31T16:00:00+02:00').getTime();
+function tick(){const diff=target-Date.now(),msg=document.getElementById('countdownMessage');if(diff<=0){['days','hours','minutes','seconds'].forEach(id=>document.getElementById(id).textContent='00');msg.textContent='The celebration day is here!';return;}const vals={days:Math.floor(diff/86400000),hours:Math.floor(diff%86400000/3600000),minutes:Math.floor(diff%3600000/60000),seconds:Math.floor(diff%60000/1000)};Object.entries(vals).forEach(([k,v])=>document.getElementById(k).textContent=String(v).padStart(2,'0'));}
 tick();setInterval(tick,1000);
 
-/* Original gentle ambient tones generated in-browser (no copyrighted song or external audio file). */
-let audioCtx=null, master=null, musicTimer=null, musicOn=false, noteIndex=0;
-const melody=[261.63,329.63,392.00,329.63,293.66,349.23,440.00,349.23];
-function playNote(){
- if(!audioCtx||!master||!musicOn)return;
- const now=audioCtx.currentTime, freq=melody[noteIndex%melody.length]; noteIndex++;
- const osc=audioCtx.createOscillator(), gain=audioCtx.createGain();
- osc.type='sine';osc.frequency.setValueAtTime(freq,now);
- gain.gain.setValueAtTime(0,now);gain.gain.linearRampToValueAtTime(.035,now+.35);gain.gain.exponentialRampToValueAtTime(.001,now+2.3);
- osc.connect(gain);gain.connect(master);osc.start(now);osc.stop(now+2.4);
-}
-async function toggleMusic(){
- const btn=document.getElementById('musicToggle');
- if(!musicOn){
-  const AC=window.AudioContext||window.webkitAudioContext;
-  if(!AC){btn.textContent='Music unavailable';return;}
-  audioCtx=audioCtx||new AC();await audioCtx.resume();
-  master=audioCtx.createGain();master.gain.value=.65;master.connect(audioCtx.destination);
-  musicOn=true;playNote();musicTimer=setInterval(playNote,1450);btn.textContent='♫ Music: On';btn.setAttribute('aria-pressed','true');
- }else{
-  musicOn=false;clearInterval(musicTimer);if(master)master.gain.setTargetAtTime(0,audioCtx.currentTime,.08);
-  btn.textContent='♫ Music: Off';btn.setAttribute('aria-pressed','false');
- }
-}
-document.getElementById('musicToggle').addEventListener('click',toggleMusic);
-document.getElementById('rsvpForm').addEventListener('submit',e=>{
- e.preventDefault();
- const name=document.getElementById('guestName').value.trim();
- const attendance=document.getElementById('attendance').value;
- const count=document.getElementById('guestCount').value;
- const message=`Hello Mohamed & Rawan!%0AName: ${encodeURIComponent(name)}%0AResponse: ${encodeURIComponent(attendance)}%0ANumber of guests: ${encodeURIComponent(count)}%0A%0AThank you for the invitation.`;
- window.open(`https://wa.me/201060895596?text=${message}`,'_blank','noopener');
-});
+/* Soft original ambient tones generated in-browser; no external audio file. */
+let audioCtx=null,master=null,musicTimer=null,musicOn=false,noteIndex=0;
+const melody=[261.63,329.63,392,329.63,293.66,349.23,440,349.23];
+function playNote(){if(!audioCtx||!master||!musicOn)return;const now=audioCtx.currentTime,freq=melody[noteIndex++%melody.length],osc=audioCtx.createOscillator(),gain=audioCtx.createGain();osc.type='sine';osc.frequency.setValueAtTime(freq,now);gain.gain.setValueAtTime(0,now);gain.gain.linearRampToValueAtTime(.035,now+.35);gain.gain.exponentialRampToValueAtTime(.001,now+2.3);osc.connect(gain);gain.connect(master);osc.start(now);osc.stop(now+2.4);}
+async function toggleMusic(){const btn=document.getElementById('musicToggle');if(!musicOn){const AC=window.AudioContext||window.webkitAudioContext;if(!AC){btn.textContent='♫ Music unavailable';return;}audioCtx=audioCtx||new AC();await audioCtx.resume();master=audioCtx.createGain();master.gain.value=.65;master.connect(audioCtx.destination);musicOn=true;playNote();musicTimer=setInterval(playNote,1450);btn.textContent='♫ Music: On';btn.setAttribute('aria-pressed','true');}else{musicOn=false;clearInterval(musicTimer);if(master)master.gain.setTargetAtTime(0,audioCtx.currentTime,.08);btn.textContent='♫ Music: Off';btn.setAttribute('aria-pressed','false');}}
+const opening=document.getElementById('opening'),openButton=document.getElementById('openInvitation');let invitationStarted=false;
+openButton.addEventListener('click',()=>{if(invitationStarted)return;invitationStarted=true;opening.classList.add('opened');openButton.disabled=true;try{toggleMusic().catch(()=>{});}catch(e){}const delay=window.matchMedia('(prefers-reduced-motion: reduce)').matches?100:1750;window.setTimeout(()=>{opening.classList.add('hide');document.getElementById('home').scrollIntoView({behavior:'smooth',block:'start'});},delay);});
+document.getElementById('musicToggle').addEventListener('click',()=>{toggleMusic().catch(()=>{});});
+document.getElementById('rsvpForm').addEventListener('submit',e=>{e.preventDefault();const name=document.getElementById('guestName').value.trim(),attendance=document.getElementById('attendance').value,count=document.getElementById('guestCount').value;const message=`Hello Mohamed & Rawan!%0AName: ${encodeURIComponent(name)}%0AResponse: ${encodeURIComponent(attendance)}%0ANumber of guests: ${encodeURIComponent(count)}%0A%0AThank you for the invitation.`;window.open(`https://wa.me/201060895596?text=${message}`,'_blank','noopener');});
 </script>
-</body>
-</html>
+</body></html>
